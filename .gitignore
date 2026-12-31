@@ -1,2 +1,12 @@
+# Базы данных
+backend/data/*.sqlite3
+backend/*.db
+backend/*.db-shm
+backend/*.db-wal
 
-New-Item .gitignore, README.md -ItemType File
+# Виртуальное окружение
+venv/
+
+# Кэш Python
+__pycache__/
+*.pyc
